@@ -90,7 +90,7 @@ elif pages == "About":
     st.title("About DermaLens")
     st.write("""
     **DermaLens** is a state-of-the-art AI-powered tool designed to assist medical professionals, students, and individuals in understanding and identifying common skin diseases.
-    - This app is developed by **Vaibhav Shrivastava**.
+    - This app is developed by **aditya thakur**.
     - It leverages deep learning models trained on dermatological datasets to deliver high-accuracy predictions.
     - The app provides detailed information and remedies for several common skin diseases.
     - It is intended for educational purposes only and should not replace professional medical consultation.
@@ -100,10 +100,10 @@ elif pages == "About":
     - Streamlit for web app development.
     - PIL and NumPy for image preprocessing.
 
-    For feedback or suggestions, reach out to **vs2409425@gmail.com**.
+    For feedback or suggestions, reach out to **adityathakur0123321@gmail.com**.
     """)
 
 
 st.sidebar.markdown("---")
-st.sidebar.markdown("Developed by **Vaibhav Shrivastava**")
+st.sidebar.markdown("Developed by **aditya thakur**")
 st.sidebar.markdown("This app is for educational purposes only. Consult a medical professional for accurate diagnosis and treatment.")
